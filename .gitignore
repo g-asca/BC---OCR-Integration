@@ -1,0 +1,9 @@
+# AL package symbols
+.alpackages/
+
+# Compiled app files
+*.app
+
+# Generated/temp merge files
+*.txt
+merge/
