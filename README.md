@@ -1,6 +1,6 @@
 # DTT OCR Integration — BC Extension 52000
 
-> **Publisher:** Key For &nbsp;|&nbsp; **Version:** 28.0.0.0 &nbsp;|&nbsp; **BC Platform:** 27.0+
+> |&nbsp; **Version:** 28.0.0.0 &nbsp;|&nbsp; **BC Platform:** 27.0+
 
 ---
 
